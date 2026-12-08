@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "name": "หนูแฮมเตอร์",
+        "price": 120,
+        "image": "https://cdn.media.ennxo.com/uploads/products/640/d4837ec7c28d4393a217c6b281536b8b.jpg"
+    },
+    {
+        "id":"2",
+        "name": "อาหาร",
+        "price": 100,
+        "image": "https://tailybuddy.com/products/9402/Little_One_feed_for_Hamsters.jpg"
+    },
+    {
+        "id": "3",
+        "name": " มาชเมโล่",
+        "price": 25,
+        "image": "https://down-th.img.susercontent.com/file/th-11134207-7rasl-m1nvl5wkd62f38"
+    },
+    {
+        "id":"4",
+        "name": "ล้อวิ่ง",
+        "price": 150,
+        "image": "https://down-th.img.susercontent.com/file/sg-11134201-8262m-mm06i9bj2rr9b9"
+    },
+    {
+        "id": "5",
+        "name": "หนูแฮมเตอร์",
+        "price": 130,
+        "image": "https://i0.wp.com/4.bp.blogspot.com/-tAM0n3W6pbA/ToEu5lyeWNI/AAAAAAAAAFI/3SOcJIVEjQA/s760/%2525E0%2525B8%252581%2525E0%2525B8%2525B4%2525E0%2525B8%252599%2525E0%2525B8%2525AD%2525E0%2525B8%2525B2%2525E0%2525B8%2525AB%2525E0%2525B8%2525B2%2525E0%2525B8%2525A3.jpg"
+    }
+]
